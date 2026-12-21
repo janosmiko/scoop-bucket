@@ -1,19 +1,19 @@
 {
-    "version": "0.19.28",
+    "version": "0.19.29",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/janosmiko/lfk/releases/download/v0.19.28/lfk_0.19.28_windows_amd64.zip",
+            "url": "https://github.com/janosmiko/lfk/releases/download/v0.19.29/lfk_0.19.29_windows_amd64.zip",
             "bin": [
                 "lfk.exe"
             ],
-            "hash": "7184e266f93dd4738c0f69900a0f520659a2136c505cccb2dd1dca9b8497e0ff"
+            "hash": "3d1ef76ad232414d79b37ff564e167a40b59f8fd4544292b457fd5bef53e2c3e"
         },
         "arm64": {
-            "url": "https://github.com/janosmiko/lfk/releases/download/v0.19.28/lfk_0.19.28_windows_arm64.zip",
+            "url": "https://github.com/janosmiko/lfk/releases/download/v0.19.29/lfk_0.19.29_windows_arm64.zip",
             "bin": [
                 "lfk.exe"
             ],
-            "hash": "0ddcf0ce3b86bb87a45e934a49441793d1faf91b5d182240bc18874e1e2cc78b"
+            "hash": "ab8319397f744786b67166c53cd813ccc962c521bc4cc5d2f59d4c0d01952ddd"
         }
     },
     "homepage": "https://github.com/janosmiko/lfk",
